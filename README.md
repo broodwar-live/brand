@@ -1,8 +1,15 @@
 🇰🇷 [한국어](README.ko.md)
 
-# broodwar.live brand
+<p align="center">
+  <a href="https://broodwar.live">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+      <img alt="broodwar.live brand files: the wordmark in SVG and PNG" src=".github/assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
-Brand assets for the broodwar.live project. All assets are rendered from the actual site CSS using Orbitron 900 via headless Chrome.
+Brand assets for the broodwar.live project. The PNGs are rendered from the site CSS with Orbitron 900 in headless Chrome. The SVG wordmarks use the same letters as outlines, so they need no font.
 
 ## Brandmark
 
@@ -14,8 +21,8 @@ Full BROODWAR LIVE logotype for headers, banners, and documentation.
 
 | Variant | File | Use |
 |---|---|---|
-| Light text (no bg) | [broodwar-live-light.png](wordmark/broodwar-live-light.png) | Over dark backgrounds |
-| Dark text (no bg) | [broodwar-live-dark.png](wordmark/broodwar-live-dark.png) | Over light backgrounds |
+| Light text (no bg) | [SVG](wordmark/broodwar-live-light.svg), [PNG](wordmark/broodwar-live-light.png) | Over dark backgrounds |
+| Dark text (no bg) | [SVG](wordmark/broodwar-live-dark.svg), [PNG](wordmark/broodwar-live-dark.png) | Over light backgrounds |
 | On dark bg | [broodwar-live-on-dark.png](wordmark/broodwar-live-on-dark.png) | Standalone, dark |
 | On light bg | [broodwar-live-on-light.png](wordmark/broodwar-live-on-light.png) | Standalone, light |
 
@@ -31,7 +38,7 @@ Full brandmark in a 512x512 rounded square for avatars, app icons, and social.
 
 ### Favicon
 
-Shield icon with BW letterforms using the blue-to-teal gradient. Matches the site's `priv/static/images/brandmark.svg`.
+Shield icon with BW letterforms using the blue-to-teal gradient. Matches the site's `static/images/brandmark.svg`.
 
 | File | Use |
 |---|---|
