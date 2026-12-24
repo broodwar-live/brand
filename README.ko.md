@@ -1,8 +1,15 @@
 🇺🇸 [English](README.md)
 
-# broodwar.live 브랜드
+<p align="center">
+  <a href="https://broodwar.live">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+      <img alt="broodwar.live brand files: the wordmark in SVG and PNG" src=".github/assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
-broodwar.live 프로젝트의 브랜드 에셋입니다. 모든 에셋은 Orbitron 900을 사용하는 실제 사이트 CSS에서 헤드리스 Chrome을 통해 렌더링됩니다.
+broodwar.live 프로젝트의 브랜드 에셋입니다. PNG 파일은 Orbitron 900을 사용하는 사이트 CSS에서 헤드리스 Chrome으로 렌더링됩니다. SVG 워드마크는 같은 글자를 윤곽선으로 변환해 폰트가 필요 없습니다.
 
 ## 브랜드마크
 
@@ -14,8 +21,8 @@ broodwar.live 프로젝트의 브랜드 에셋입니다. 모든 에셋은 Orbitr
 
 | 변형 | 파일 | 용도 |
 |---|---|---|
-| 밝은 텍스트 (배경 없음) | [broodwar-live-light.png](wordmark/broodwar-live-light.png) | 어두운 배경 위에 사용 |
-| 어두운 텍스트 (배경 없음) | [broodwar-live-dark.png](wordmark/broodwar-live-dark.png) | 밝은 배경 위에 사용 |
+| 밝은 텍스트 (배경 없음) | [SVG](wordmark/broodwar-live-light.svg), [PNG](wordmark/broodwar-live-light.png) | 어두운 배경 위에 사용 |
+| 어두운 텍스트 (배경 없음) | [SVG](wordmark/broodwar-live-dark.svg), [PNG](wordmark/broodwar-live-dark.png) | 밝은 배경 위에 사용 |
 | 어두운 배경 포함 | [broodwar-live-on-dark.png](wordmark/broodwar-live-on-dark.png) | 단독 사용, 어두운 버전 |
 | 밝은 배경 포함 | [broodwar-live-on-light.png](wordmark/broodwar-live-on-light.png) | 단독 사용, 밝은 버전 |
 
@@ -31,7 +38,7 @@ broodwar.live 프로젝트의 브랜드 에셋입니다. 모든 에셋은 Orbitr
 
 ### 파비콘
 
-블루-투-틸 그라디언트를 사용한 BW 레터폼 방패 아이콘. 사이트의 `priv/static/images/brandmark.svg`와 일치합니다.
+블루-투-틸 그라디언트를 사용한 BW 레터폼 방패 아이콘. 사이트의 `static/images/brandmark.svg`와 일치합니다.
 
 | 파일 | 용도 |
 |---|---|
